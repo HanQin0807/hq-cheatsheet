@@ -9,6 +9,15 @@
 | `<Course>_Full_Review.pdf` | 按讲次整理概念、公式和方法对照，逐题讲解原例题。每组公式下方说明用途、适用条件及符号。 | A4 竖版三列，黑白，正文 6.5 pt |
 | `<Course>_Core_Formula_Quickref.pdf` | 提取常用公式和关键术语，保留符号释义、适用条件和回查位置。 | A4 横版三列，黑白 |
 
+## FITE7410 模板预览
+
+这两份 PDF 展示默认排版。页面保留原来的方向、三栏结构和少量首页文字，其余课程内容已用灰条遮挡。PDF 为图像版。
+
+| 完整复习版 · A4 竖版 | 核心公式速查版 · A4 横版 |
+|---|---|
+| [![完整复习版首页](examples/full-review.png)](examples/full-review.pdf) | [![核心公式速查版首页](examples/core-formulas.png)](examples/core-formulas.pdf) |
+| [查看 PDF（8 页）](examples/full-review.pdf) | [查看 PDF（2 页）](examples/core-formulas.pdf) |
+
 ## 在 Codex 中使用
 
 1. 将本仓库克隆到你的课程工作区下的 `.agents/skills/make-cheatsheets`。如果已经安装此 skill，可以跳过这一步。
